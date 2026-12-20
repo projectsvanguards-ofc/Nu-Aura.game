@@ -1,0 +1,27 @@
+{
+  "name": "DuelChat",
+  "type": "object",
+  "properties": {
+    "room_id": {
+      "type": "string"
+    },
+    "room_code": {
+      "type": "string"
+    },
+    "sender_email": {
+      "type": "string"
+    },
+    "sender_name": {
+      "type": "string"
+    },
+    "message": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "room_id",
+    "sender_email",
+    "sender_name",
+    "message"
+  ]
+}

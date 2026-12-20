@@ -1,0 +1,32 @@
+{
+  "name": "PlayerProfile",
+  "type": "object",
+  "properties": {
+    "user_email": {
+      "type": "string"
+    },
+    "display_name": {
+      "type": "string"
+    },
+    "aura": {
+      "type": "number",
+      "default": 0
+    },
+    "xp": {
+      "type": "number",
+      "default": 0
+    },
+    "avatar_emoji": {
+      "type": "string",
+      "default": "\ud83d\uddff"
+    },
+    "bp_level": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "user_email",
+    "display_name"
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "name": "DuelRoom",
+  "type": "object",
+  "properties": {
+    "code": {
+      "type": "string"
+    },
+    "host_email": {
+      "type": "string"
+    },
+    "host_name": {
+      "type": "string"
+    },
+    "guest_email": {
+      "type": "string"
+    },
+    "guest_name": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "waiting",
+        "playing",
+        "finished"
+      ],
+      "default": "waiting"
+    },
+    "is_friend_challenge": {
+      "type": "boolean",
+      "default": false
+    },
+    "host_ready": {
+      "type": "boolean",
+      "default": false
+    },
+    "guest_ready": {
+      "type": "boolean",
+      "default": false
+    },
+    "round": {
+      "type": "number",
+      "default": 0
+    },
+    "host_played": {
+      "type": "string"
+    },
+    "guest_played": {
+      "type": "string"
+    },
+    "host_wins": {
+      "type": "number",
+      "default": 0
+    },
+    "guest_wins": {
+      "type": "number",
+      "default": 0
+    },
+    "winner": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "code",
+    "host_email",
+    "host_name"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "CardTrade",
+  "type": "object",
+  "properties": {
+    "from_email": {
+      "type": "string"
+    },
+    "to_email": {
+      "type": "string"
+    },
+    "offered_card_id": {
+      "type": "string"
+    },
+    "wanted_card_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pending",
+        "accepted",
+        "rejected",
+        "cancelled"
+      ],
+      "default": "pending"
+    }
+  },
+  "required": [
+    "from_email",
+    "to_email",
+    "offered_card_id",
+    "wanted_card_id"
+  ]
+}

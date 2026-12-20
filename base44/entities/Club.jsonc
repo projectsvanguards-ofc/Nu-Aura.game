@@ -1,0 +1,35 @@
+{
+  "name": "Club",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "emoji": {
+      "type": "string",
+      "default": "\ud83c\udfae"
+    },
+    "color": {
+      "type": "string",
+      "default": "from-primary to-accent"
+    },
+    "founder_email": {
+      "type": "string"
+    },
+    "founder_name": {
+      "type": "string"
+    },
+    "member_count": {
+      "type": "number",
+      "default": 1
+    }
+  },
+  "required": [
+    "name",
+    "founder_email",
+    "founder_name"
+  ]
+}

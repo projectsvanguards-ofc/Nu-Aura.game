@@ -1,0 +1,44 @@
+{
+  "name": "CardMarket",
+  "type": "object",
+  "properties": {
+    "seller_email": {
+      "type": "string"
+    },
+    "seller_name": {
+      "type": "string"
+    },
+    "card_id": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "venda",
+        "troca"
+      ],
+      "default": "venda"
+    },
+    "price": {
+      "type": "number",
+      "default": 0
+    },
+    "wanted_card_id": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ativo",
+        "vendido",
+        "cancelado"
+      ],
+      "default": "ativo"
+    }
+  },
+  "required": [
+    "seller_email",
+    "card_id",
+    "type"
+  ]
+}
