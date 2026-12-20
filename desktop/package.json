@@ -1,0 +1,29 @@
+{
+  "name": "nuaura-desktop",
+  "version": "1.0.0",
+  "description": "NuAura para Windows",
+  "author": "NuAura",
+  "main": "main.js",
+  "scripts": {
+    "dist": "electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.nuaura.app",
+    "productName": "NuAura",
+    "files": [
+      "main.js"
+    ],
+    "win": {
+      "target": [
+        "portable"
+      ]
+    },
+    "portable": {
+      "artifactName": "NuAura.exe"
+    }
+  }
+}

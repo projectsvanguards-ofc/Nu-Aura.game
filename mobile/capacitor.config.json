@@ -1,0 +1,12 @@
+{
+  "appId": "com.nuaura.app",
+  "appName": "NuAura",
+  "webDir": "www",
+  "server": {
+    "url": "https://nu-aura.base44.app",
+    "cleartext": false
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
